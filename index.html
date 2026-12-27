@@ -2,30 +2,37 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>xDecisionSystems Lab</title>
-<link rel="icon" type="image/png" href="img/site-icon.png">
-<link rel="stylesheet" href="style.css?v=2">
-<script src="theme.js?v=2"></script>
+<link rel="icon" href="_unstacked/site-icon.png">
+<link rel="stylesheet" href="_unstacked/code.css?v=6ff2f6382705">
+<link rel="stylesheet" href="_unstacked/lab.css?v=6ff2f6382705">
+<link rel="stylesheet" href="_unstacked/lab-colors.css?v=6ff2f6382705">
+<script src="_unstacked/lab.js?v=6ff2f6382705" data-base="."></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
 <div class="bar">
+<div class="identity">
 <a class="brand" href="./">xDecisionSystems Lab</a>
+</div>
 <nav aria-label="Main">
-<a href="./">Home</a>
+<a href="./" aria-current="page">Home</a>
 <a href="#hiring">Join xDS</a>
 <a href="#funded-projects-grants">Funded Projects</a>
 </nav>
+<button type="button" class="search-open" aria-haspopup="dialog" hidden>Search</button>
 <label class="theme" hidden>Theme <select><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
 </div>
 </header>
 <main id="main">
+
 <h1 class="sr">xDecisionSystems Lab</h1>
 <section class="about">
 <div class="profile">
-<p><img src="img/lab-avatar.png" alt="xDecisionSystems Lab logo"></p>
+<p><img alt="xDecisionSystems Lab logo" src="assets/website/lab-avatar.png" /></p>
 <p><a href="https://iems.ucf.edu/">Industrial Engineering &amp; Management Systems</a>, Univ. of Central Florida</p>
 <p><a href="https://github.com/ADCLab">GitHub</a> · <a href="https://www.linkedin.com/company/ucf-adc">LinkedIn</a></p>
 </div>
@@ -53,95 +60,77 @@
 </div>
 </div>
 </div>
+</section><section class="public-widget public-widget-switching-cards" id="hiring">
+  <div class="data-cards-widget">
+<h2>Join the xDecisionSystems Lab</h2><div class="data-cards-text"><p>The xDecisionSystems Lab is regularly seeking undergraduate, graduate and post-doc researchers to work on a variety of projects. Given the focus and technical requirements of our research, qualified graduate and post-doc candidates are expected to have a demonstrated track record of excellence in mathematics (calc, stats/prob, lin alg), programming, and analytical fields (at least one of the following: controls, optimization, dynamics, simulation). Information for those interested in undergraduate, graduate and post-doc positions, including specific calls, can be found below.</p>
+<p><a href="website/positions/">All positions</a></p></div>    <div class="data-card-filters" role="group" aria-label="Filter Join the xDecisionSystems Lab" hidden>
+      <button type="button" class="data-card-filter is-active" data-card-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="data-card-filter" data-card-filter="postdoc" aria-pressed="false">Post-doc</button>
+      <button type="button" class="data-card-filter" data-card-filter="graduate" aria-pressed="false">Graduate</button>
+      <button type="button" class="data-card-filter" data-card-filter="undergrad" aria-pressed="false">Undergrad</button>
+      <button type="button" class="data-card-filter" data-card-filter="visiting" aria-pressed="false">Visiting Scholar</button>
+    </div>
+    <ul class="data-card-grid" data-scroll-row data-continuous>
+      <li class="data-card" data-card-filters="postdoc">
+        <h3><a href="website/post-doc/">Post-Doc Position</a></h3>
+<div class="data-card-text"><p>Based on funding availability the xDecisionSystems Lab typically hires 1 or 2 post-doc researchers each year.</p></div><span class="data-card-label">Post-doc</span><time>Dec 26, 2026</time>      </li>
+      <li class="data-card" data-card-filters="graduate">
+        <h3><a href="website/graduate/">Graduate Positions</a></h3>
+<div class="data-card-text"><p>Each year the xDecisionSystems Lab seeks to hire talented and energetic graduate researchers to join our research group.</p></div><span class="data-card-label">Graduate</span><time>Dec 26, 2026</time>      </li>
+      <li class="data-card" data-card-filters="undergrad">
+        <h3><a href="website/undergraduate/">Undergrad Researcher</a></h3>
+<div class="data-card-text"><p>We are always looking for talented and energetic undergrads to join our research group.</p></div><span class="data-card-label">Undergrad</span><time>Dec 26, 2026</time>      </li>
+      <li class="data-card" data-card-filters="visiting">
+        <h3><a href="website/visiting-scholar/">Visiting Scholar</a></h3>
+<div class="data-card-text"><p>The xDecisionSystems Lab welcomes visitors from across the United States and around the world.</p></div><span class="data-card-label">Visiting Scholar</span><time>Dec 26, 2026</time>      </li>
+    </ul>
+    <p data-card-empty hidden>No cards match this filter.</p>
+  </div>
 </section>
-<section>
-<h2 id="hiring">Join the xDecisionSystems Lab</h2>
-<p>The xDecisionSystems Lab is regularly seeking undergraduate, graduate and post-doc researchers to work on a variety of projects. Given the focus and technical requirements of our research, qualified graduate and post-doc candidates are expected to have a demonstrated track record of excellence in mathematics (calc, stats/prob, lin alg), programming, and analytical fields (at least one of the following: controls, optimization, dynamics, simulation). Information for those interested in undergraduate, graduate and post-doc positions, including specific calls, can be found below.</p>
-<div class="filters" role="group" aria-label="Filter positions" hidden>
-<button type="button" data-filter="all" aria-pressed="true">All</button>
-<button type="button" data-filter="postdoc" aria-pressed="false">Post-doc</button>
-<button type="button" data-filter="graduate" aria-pressed="false">Graduate</button>
-<button type="button" data-filter="undergrad" aria-pressed="false">Undergrad</button>
-<button type="button" data-filter="visiting" aria-pressed="false">Visiting Scholar</button>
-</div>
-<p class="sr" role="status" id="filter-status"></p>
-<ul class="cards">
-<li class="card linked" data-tags="postdoc">
-<p class="label">Post-doc</p>
-<h3><a href="positions/post-doc/">Post-Doc Position</a></h3>
-<p>Based on funding availability the xDecisionSystems Lab typically hires 1 or 2 post-doc researchers each year.</p>
-<p class="date">12/26/26</p>
-</li>
-<li class="card linked" data-tags="graduate">
-<p class="label">Graduate</p>
-<h3><a href="positions/graduate/">Graduate Positions</a></h3>
-<p>Each year the xDecisionSystems Lab seeks to hire talented and energetic graduate researchers to join our research group.</p>
-<p class="date">12/26/26</p>
-</li>
-<li class="card linked" data-tags="undergrad">
-<p class="label">Undergrad</p>
-<h3><a href="positions/undergraduate/">Undergrad Researcher</a></h3>
-<p>We are always looking for talented and energetic undergrads to join our research group.</p>
-<p class="date">12/26/26</p>
-</li>
-<li class="card linked" data-tags="visiting">
-<p class="label">Visiting Scholar</p>
-<h3><a href="positions/visiting-scholar/">Visiting Scholar</a></h3>
-<p>The xDecisionSystems Lab welcomes visitors from across the United States and around the world.</p>
-<p class="date">12/26/26</p>
-</li>
-</ul>
-<p><a href="positions/">All positions</a></p>
-<h2 id="funded-projects-grants">Funded Projects &amp; Grants</h2>
-<ul class="cards">
-<li class="card" id="understanding-the-transition-from-political-discourse-to-election-motivated-violent-extremism">
-<p class="label"><a href="https://www.unomaha.edu/ncite/index.php">DHS National Counterterrorism Innovation, Technology, and Education Center (NCITE)</a></p>
-<h3>Understanding the Transition from Political Discourse to Election-Motivated Violent Extremism</h3>
-<p class="date">Dec 2026</p>
-</li>
-<li class="card" id="human-ai-collaboration-in-autonomous-aerial-vehicles">
-<p class="label"><a href="https://www.onr.navy.mil/">Office of Naval Research</a></p>
-<h3>Human-AI Collaboration in Autonomous Aerial Vehicles</h3>
-<p class="date">Dec 2026</p>
-</li>
-<li class="card" id="expanding-the-pipeline-vertical-research-at-scale-ii">
-<p class="label"><a href="https://www.unomaha.edu/ncite/index.php">DHS National Counterterrorism Innovation, Technology, and Education Center (NCITE)</a></p>
-<h3>Expanding the Pipeline: Vertical Research at Scale II</h3>
-<p class="date">Dec 2026</p>
-</li>
-<li class="card" id="agility-prime-orb-common-reference">
-<p class="label"><a href="https://afwerxchallenge.com/">AFWERX (Air Force Research Laboratory)</a></p>
-<h3>Agility Prime: ORB Common Reference</h3>
-<p class="date">Dec 2026</p>
-</li>
-<li class="card" id="supervise-it-optimizing-intelligent-robot-integration-through-feedback-to-workers-and-supervisors">
-<p class="label"><a href="https://www.nsf.gov">National Science Foundation</a> · <a href="https://nsf.gov/awardsearch/showAward?AWD_ID=2026467">See Award</a></p>
-<h3>Supervise It! Optimizing Intelligent Robot Integration Through Feedback to Workers and Supervisors</h3>
-<p class="date">Dec 2026</p>
-</li>
-<li class="card" id="expanding-the-pipeline-vertical-research-at-scale">
-<p class="label"><a href="https://www.unomaha.edu/ncite/index.php">DHS National Counterterrorism Innovation, Technology, and Education Center (NCITE)</a></p>
-<h3>Expanding the Pipeline: Vertical Research at Scale</h3>
-<p class="date">Dec 2026</p>
-</li>
-<li class="card" id="forecasting-and-estimating-the-impact-of-severe-weather-on-power-distribution-systems">
-<p class="label"><a href="https://orise.orau.gov/">DHS / Oak Ridge Institute for Science Education</a></p>
-<h3>Forecasting and Estimating the Impact of Severe Weather on Power Distribution Systems</h3>
-<p class="date">Dec 2026</p>
-</li>
-<li class="card" id="google-cloud-credits">
-<p class="label"><a href="https://www.google.com">Google</a></p>
-<h3>Google Cloud Credits</h3>
-<p class="date">Dec 2026</p>
-</li>
-<li class="card" id="simio-simulation-software-grant">
-<p class="label"><a href="https://www.simio.com">Simio</a></p>
-<h3>Simio Simulation Software Grant</h3>
-<p class="date">Dec 2026</p>
-</li>
-</ul>
+<section class="public-widget public-widget-data-cards" id="funded-projects-grants">
+  <div class="data-cards-widget">
+<h2>Funded Projects &amp; Grants</h2>    <ul class="data-card-grid">
+      <li class="data-card" data-card-filters="">
+        <h3>Understanding the Transition from Political Discourse to Election-Motivated Violent Extremism</h3>
+<div class="data-card-text"><p><a href="https://www.unomaha.edu/ncite/index.php">Sponsor website</a></p></div><span class="data-card-label">DHS National Counterterrorism Innovation, Technology, and Education Center (NCITE)</span><time>Jul 2022</time>      </li>
+      <li class="data-card" data-card-filters="">
+        <h3>Human-AI Collaboration in Autonomous Aerial Vehicles</h3>
+<div class="data-card-text"><p><a href="https://www.onr.navy.mil/">Sponsor website</a></p></div><span class="data-card-label">Office of Naval Research</span><time>Aug 2021</time>      </li>
+      <li class="data-card" data-card-filters="">
+        <h3>Expanding the Pipeline: Vertical Research at Scale II</h3>
+<div class="data-card-text"><p><a href="https://www.unomaha.edu/ncite/index.php">Sponsor website</a></p></div><span class="data-card-label">DHS National Counterterrorism Innovation, Technology, and Education Center (NCITE)</span><time>Jul 2021</time>      </li>
+      <li class="data-card" data-card-filters="">
+        <h3>Agility Prime: ORB Common Reference</h3>
+<div class="data-card-text"><p><a href="https://afwerxchallenge.com/">Sponsor website</a></p></div><span class="data-card-label">AFWERX (Air Force Research Laboratory)</span><time>Jan 2021</time>      </li>
+      <li class="data-card" data-card-filters="">
+        <h3>Supervise It! Optimizing Intelligent Robot Integration Through Feedback to Workers and Supervisors</h3>
+<div class="data-card-text"><p><a href="https://www.nsf.gov">Sponsor website</a> · <a href="https://nsf.gov/awardsearch/showAward?AWD_ID=2026467">See Award</a></p></div><span class="data-card-label">National Science Foundation</span><time>Aug 2020</time>      </li>
+      <li class="data-card" data-card-filters="">
+        <h3>Expanding the Pipeline: Vertical Research at Scale</h3>
+<div class="data-card-text"><p><a href="https://www.unomaha.edu/ncite/index.php">Sponsor website</a></p></div><span class="data-card-label">DHS National Counterterrorism Innovation, Technology, and Education Center (NCITE)</span><time>Jul 2020</time>      </li>
+      <li class="data-card" data-card-filters="">
+        <h3>Forecasting and Estimating the Impact of Severe Weather on Power Distribution Systems</h3>
+<div class="data-card-text"><p><a href="https://orise.orau.gov/">Sponsor website</a></p></div><span class="data-card-label">DHS / Oak Ridge Institute for Science Education</span><time>Feb 2020</time>      </li>
+      <li class="data-card" data-card-filters="">
+        <h3>Google Cloud Credits</h3>
+<div class="data-card-text"><p><a href="https://www.google.com">Sponsor website</a></p></div><span class="data-card-label">Google</span><time>Feb 2019</time>      </li>
+      <li class="data-card" data-card-filters="">
+        <h3>Simio Simulation Software Grant</h3>
+<div class="data-card-text"><p><a href="https://www.simio.com">Sponsor website</a></p></div><span class="data-card-label">Simio</span><time>Feb 2019</time>      </li>
+    </ul>
+    <p data-card-empty hidden>No cards match this filter.</p>
+  </div>
 </section>
+
+
 </main>
-<footer>Preview version</footer>
+<dialog class="search" aria-label="Search">
+<form method="dialog"><button>Close</button></form>
+<label for="mkdocs-search-query">Search this site</label>
+<input type="search" id="mkdocs-search-query" autocomplete="off">
+<div id="mkdocs-search-results" data-no-results-text="No results found" aria-live="polite"></div>
+</dialog>
+<script src="_unstacked/widgets.js?v=5836dcdb9509"></script>
+<script src="search/main.js"></script>
 </body>
 </html>
